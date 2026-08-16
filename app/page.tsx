@@ -15,11 +15,11 @@ export default function Home() {
         
         {/* Navigation / Links Section */}
         <div className="flex gap-6 mt-12">
-          <a href="#" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
+          <a href="www.linkedin.com/in/christophervixama" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
             Work
           </a>
           {/* FIXED: Updated link destination placeholder to be valid and changed colors for better accessibility contrast */}
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors underline decoration-2 underline-offset-4">
+          <a href="https://github.com/christophervixama" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors underline decoration-2 underline-offset-4">
             GitHub Profile
           </a>
         </div>
