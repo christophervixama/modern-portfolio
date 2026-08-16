@@ -15,7 +15,7 @@ export default function Home() {
         
         {/* Navigation / Links Section */}
         <div className="flex gap-6 mt-12">
-          <a href="www.linkedin.com/in/christophervixama" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
+          <a href="https://linkedin.com/in/christophervixama" className="text-sm font-medium text-neutral-400 hover:text-white transition-colors">
             Work
           </a>
           {/* FIXED: Updated link destination placeholder to be valid and changed colors for better accessibility contrast */}
